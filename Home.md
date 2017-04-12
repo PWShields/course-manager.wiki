@@ -13,5 +13,8 @@ Given the above, what value are we adding?
 1. The data will be available in different formats so that it can be reused by other applications. 
 
 # Features
-What software features do we need to enable us to deliver the capability listed above?  
-Manage course Trainer details
+What software features do we need to enable us to deliver the capability listed above? 
+1. CRUD     
+    1. Manage course Trainer details  
+   1. Manage course Provider details 
+    1. Manager Course details
