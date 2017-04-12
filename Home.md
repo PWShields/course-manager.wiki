@@ -1,12 +1,14 @@
 # Background
 
-As a software developer I like to keep my skills up to date. I have found one of the best ways to do this is through online video courses. There are a number of providers and it gets hard to remember what courses I have bought from where. So this small web application is designed to serve 2 purposes; it to try out technology ideas I am interested in and provide a way to manage courses I am enrolled in.
+As a software developer I like to keep my skills up to date. I have found one of the best ways to do this is through online video courses. There are a number of providers and it gets hard to remember what courses I have bought from where. So this small web application is designed to serve 2 purposes; it to try out technology ideas I am interested in and provide a way to manage courses I am enrolled in.  
 
-# Business Capability
+
+# Business Capability  
+
 Given the above, what value are we adding? I can track all my courses in one place and this will:  
-    i) I can see if I already have a course or a similar course and there-fore can avoid wasting money on things I don't need.
-    ii) I can see all my courses easily so I won't forget about them.
-    iii) I can see the status of my courses and make sure I get the most value by completing the highest value ones.
+I can see if I already have a course or a similar course and there-fore can avoid wasting money on things I don't need.
+I can see all my courses easily so I won't forget about them.
+I can see the status of my courses and make sure I get the most value by completing the highest value ones.
 
 
 
