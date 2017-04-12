@@ -5,14 +5,12 @@ As a software developer I like to keep my skills up to date. I have found one of
 
 # Business Capability  
 
-Given the above, what value are we adding? I can track all my courses in one place and this will:  
+Given the above, what value are we adding?   
+1. I can track all my courses in one place and this will:  
    1.  I can see if I already have a course or a similar course and there-fore can avoid wasting money on things I don't need.  
-1. I can see all my courses easily so I won't forget about them.  
-1. I can see the status of my courses and make sure I get the most value by completing the highest value ones.  
-
-
-
-
-
+      1. I can see all my courses easily so I won't forget about them.  
+        1. I can see the status of my courses and make sure I get the most value by completing the highest value ones.  
 
 # Features
+What software features do we need to enable us to deliver the capability listed above?  
+Manage course Trainer details
