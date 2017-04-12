@@ -1,6 +1,6 @@
 # Background
 
-As a software developer I like to keep my skills up to date. I have found one of the best ways to do this is through online video courses. There are a number of providers and it gets hard to remember what courses I have bought from where. So this small web application is designed to serve 2 purposes; it to try out technology ideas I am interested in and provide a way to manage courses I am enrolled in.  
+As a software developer I like to keep my skills up to date. I have found one of the best ways to do this is through online video courses. There are a number of providers and it gets hard to remember what courses I have bought from where. So this small web application is designed to serve 2 purposes; to try out technology ideas I am interested in and provide a way to manage courses I am enrolled in.  
 
 
 # Business Capability  
