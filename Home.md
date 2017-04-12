@@ -14,7 +14,9 @@ Given the above, what value are we adding?
 
 # Features
 What software features do we need to enable us to deliver the capability listed above? 
-1. CRUD     
+1. CRUD - provide a web based interface to save and update details    
     1. Manage course Trainer details  
    1. Manage course Provider details 
     1. Manager Course details
+1. Machine to machine API (JSON)
+1. Machine to machine API (HAL+JSON)
